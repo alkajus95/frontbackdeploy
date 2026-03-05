@@ -1,4 +1,4 @@
-const API_URL = "/tarea"; 
+const API_URL = "/tareas"; 
 const lista = document.getElementById("lista");
 
 async function getTareas() {
