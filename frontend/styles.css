@@ -1,0 +1,53 @@
+:root { 
+    --bg: #0f172a; 
+    --card: #1e293b; 
+    --accent: #38bdf8; 
+    --text: #f8fafc; 
+}
+body { 
+    font-family: system-ui, sans-serif; 
+    background: var(--bg); 
+    color: var(--text); 
+    display: flex; 
+    justify-content: center; 
+    padding: 2rem; 
+}
+.container { width: 100%; max-width: 500px; }
+.form-card { 
+    background: var(--card); 
+    padding: 1.5rem; 
+    border-radius: 12px; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 10px; 
+    margin-bottom: 2rem; 
+}
+input { 
+    padding: 10px; 
+    border-radius: 6px; 
+    border: 1px solid #334155; 
+    background: #0f172a; 
+    color: white; 
+}
+button { 
+    background: var(--accent); 
+    color: #0f172a; 
+    border: none; 
+    padding: 10px; 
+    border-radius: 6px; 
+    cursor: pointer; 
+    font-weight: bold; 
+}
+button.secondary { background: #64748b; color: white; margin-bottom: 1rem; }
+li { 
+    background: var(--card); 
+    margin-bottom: 10px; 
+    padding: 1rem; 
+    border-radius: 8px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+.completed { text-decoration: line-through; opacity: 0.6; }
+.actions { display: flex; gap: 5px; }
+.btn-del { background: #ef4444; color: white; }
